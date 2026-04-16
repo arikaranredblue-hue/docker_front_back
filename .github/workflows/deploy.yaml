@@ -22,16 +22,16 @@ jobs:
                 password: ${{secrets.DOCKER_PASSWORD}}
             - name: docker_build_imagee
               run: |
-                docker build -t ${{ secrets.DOCKER_USERNAME}}/myapp:v1 ./frontend
+                docker build -t ${{ secrets.DOCKER_USERNAME}}/myapp:v10 ./frontend
 
             - name: docker_push_image
               run: |
-                 docker push ${{ secrets.DOCKER_USERNAME}}/myapp:v1 
+                 docker push ${{ secrets.DOCKER_USERNAME}}/myapp:v10 
 
             - name: docker_build_images_2
               run: |
-                 docker build -t ${{ secrets.DOCKER_USERNAME}}/myback:v1 ./backend
+                 docker build -t ${{ secrets.DOCKER_USERNAME}}/myback:v20 ./backend
 
             - name: docker_push_image_2
               run: |
-                 docker push ${{ secrets.DOCKER_USERNAME}}/myback:v1 
+                 docker push ${{ secrets.DOCKER_USERNAME}}/myback:v20 
