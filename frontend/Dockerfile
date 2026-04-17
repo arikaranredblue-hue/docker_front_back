@@ -12,5 +12,5 @@ RUN chown -R appuser:appgroup /usr/share/nginx/html/ \
     /var/log/nginx/
 
 USER appuser
-EXPOSE 80
+EXPOSE 8000
 CMD [ "nginx" , "-g" , "daemon off;" ]
